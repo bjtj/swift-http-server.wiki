@@ -11,7 +11,7 @@ public class HttpServer
 ### `monitorHandlerType`
 
 ``` swift
-public typealias monitorHandlerType = ((HttpServer.Status, Error?) -> Void)
+public typealias monitorHandlerType = ((String?, HttpServer.Status, Error?) -> Void)
 ```
 
 ## Initializers
@@ -62,12 +62,12 @@ Set Router
 public func route(pattern: String, handler: HttpRequestHandler?) throws 
 ```
 
-### `monitor(monitorHandler:)`
+### `monitor(monitorName:monitorHandler:)`
 
 set monitor
 
 ``` swift
-public func monitor(monitorHandler: monitorHandlerType?) -> Void 
+public func monitor(monitorName: String?, monitorHandler: monitorHandlerType?) -> Void 
 ```
 
 ### `run(readyHandler:)`
