@@ -6,6 +6,14 @@ Http Server
 public class HttpServer 
 ```
 
+## Nested Type Aliases
+
+### `monitorHandlerType`
+
+``` swift
+public typealias monitorHandlerType = ((HttpServer.Status, Error?) -> Void)
+```
+
 ## Initializers
 
 ### `init(hostname:port:backlog:reusePort:)`
@@ -52,6 +60,14 @@ Set Router
 
 ``` swift
 public func route(pattern: String, handler: HttpRequestHandler?) throws 
+```
+
+### `monitor(monitorHandler:)`
+
+set monitor
+
+``` swift
+public func monitor(monitorHandler: monitorHandlerType?) -> Void 
 ```
 
 ### `run(readyHandler:)`

@@ -12,6 +12,12 @@ public enum HttpServerError: Error
 
 ## Enumeration Cases
 
+### `alreadyRunning`
+
+``` swift
+case alreadyRunning
+```
+
 ### `insufficientHeaderString`
 
 ``` swift

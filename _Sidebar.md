@@ -12,6 +12,7 @@
   - [HttpRequest](./HttpRequest)
   - [HttpResponse](./HttpResponse)
   - [HttpServer](./HttpServer)
+  - [HttpServer.Status](./HttpServer.Status)
   - [HttpServerError](./HttpServerError)
   - [HttpServerRouter](./HttpServerRouter)
   - [HttpSpecVersion](./HttpSpecVersion)

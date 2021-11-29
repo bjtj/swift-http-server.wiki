@@ -28,6 +28,7 @@
   - [HttpConnectionType](./HttpConnectionType):
     HttpConnectionType
   - [HttpPacketReaderType](./HttpPacketReaderType)
+  - [HttpServer.Status](./HttpServer_Status)
   - [HttpServerError](./HttpServerError):
     HttpServerError
   - [HttpSpecVersion](./HttpSpecVersion):
