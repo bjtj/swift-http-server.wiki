@@ -1,0 +1,37 @@
+# HttpServerError
+
+HttpServerError
+
+``` swift
+public enum HttpServerError: Error 
+```
+
+## Inheritance
+
+`Error`
+
+## Enumeration Cases
+
+### `insufficientHeaderString`
+
+``` swift
+case insufficientHeaderString
+```
+
+### `operationFailed`
+
+``` swift
+case operationFailed(string: String)
+```
+
+### `custom`
+
+``` swift
+case custom(string: String)
+```
+
+### `illegalArgument`
+
+``` swift
+case illegalArgument(string: String)
+```

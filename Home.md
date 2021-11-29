@@ -1,1 +1,49 @@
-Welcome to the swift-http-server wiki!
+# Types
+
+  - [ChunkedTransfer](./ChunkedTransfer):
+    ChunkedTransfer
+  - [FirstLine](./FirstLine):
+    FirstLine
+  - [HttpHeader](./HttpHeader):
+    Http Header
+  - [HttpPacketReaderContext](./HttpPacketReaderContext)
+  - [HttpPacketReader](./HttpPacketReader)
+  - [HttpRequest](./HttpRequest)
+  - [HttpResponse](./HttpResponse):
+    HttpResponse
+  - [HttpServer](./HttpServer):
+    Http Server
+  - [HttpServerRouter](./HttpServerRouter):
+    Router
+  - [HttpStatusCode](./HttpStatusCode)
+  - [InetAddress](./InetAddress):
+    InetAddress
+  - [KeyValuePair](./KeyValuePair):
+    KeyValuePair
+  - [Network](./Network):
+    Network
+  - [Transfer](./Transfer):
+    Transfer
+  - [ChunkedTransferFormatError](./ChunkedTransferFormatError)
+  - [HttpConnectionType](./HttpConnectionType):
+    HttpConnectionType
+  - [HttpPacketReaderType](./HttpPacketReaderType)
+  - [HttpServerError](./HttpServerError):
+    HttpServerError
+  - [HttpSpecVersion](./HttpSpecVersion):
+    HttpSpecVersion
+  - [HttpTransferEncoding](./HttpTransferEncoding):
+    HttpTransferEncoding
+  - [InetAddressError](./InetAddressError):
+    InetAddressError
+  - [InetVersion](./InetVersion):
+    InetVersion
+
+# Protocols
+
+  - [HttpRequestHandler](./HttpRequestHandler):
+    HttpRequestHandler
+
+# Global Typealiases
+
+  - [HttpPacketReaderDelegate](./HttpPacketReaderDelegate)
