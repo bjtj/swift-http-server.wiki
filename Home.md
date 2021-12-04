@@ -15,7 +15,6 @@
     Http Server
   - [HttpServerRouter](./HttpServerRouter):
     Router
-  - [HttpStatusCode](./HttpStatusCode)
   - [InetAddress](./InetAddress):
     InetAddress
   - [KeyValuePair](./KeyValuePair):
@@ -33,6 +32,8 @@
     HttpServerError
   - [HttpSpecVersion](./HttpSpecVersion):
     HttpSpecVersion
+  - [HttpStatusCode](./HttpStatusCode):
+    Http Status Code
   - [HttpTransferEncoding](./HttpTransferEncoding):
     HttpTransferEncoding
   - [InetAddressError](./InetAddressError):

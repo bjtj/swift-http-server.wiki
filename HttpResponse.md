@@ -8,16 +8,10 @@ public class HttpResponse
 
 ## Initializers
 
-### `init(specVersion:code:)`
+### `init(specVersion:statusCode:)`
 
 ``` swift
-public init(specVersion: HttpSpecVersion = .HTTP1_1, code: Int) 
-```
-
-### `init(specVersion:code:reason:)`
-
-``` swift
-public init(specVersion: HttpSpecVersion = .HTTP1_1, code: Int, reason: String?) 
+public init(specVersion: HttpSpecVersion = .HTTP1_1, statusCode: HttpStatusCode) 
 ```
 
 ## Properties
@@ -58,10 +52,17 @@ public var reason: String?
 public var contentType: String? 
 ```
 
+### `status`
+
+``` swift
+public var status: HttpStatusCode? 
+```
+
 ## Methods
 
 ### `setStatus(code:reason:)`
 
 ``` swift
-public func setStatus(code: Int, reason: String? = nil) 
+@available(*, deprecated, renamed: "status")
+    public func setStatus(code: Int, reason: String? = nil) 
 ```

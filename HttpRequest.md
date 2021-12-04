@@ -49,3 +49,15 @@ public var path: String
 ``` swift
 public var httpProtocol: String 
 ```
+
+### `contentType`
+
+``` swift
+public var contentType: String? 
+```
+
+### `contentLength`
+
+``` swift
+public var contentLength: Int? 
+```
