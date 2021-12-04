@@ -44,10 +44,10 @@ public var method: String
 public var path: String 
 ```
 
-### `httpProtocol`
+### `` `protocol` ``
 
 ``` swift
-public var httpProtocol: String 
+public var `protocol`: HttpSpecVersion? 
 ```
 
 ### `contentType`

@@ -12,6 +12,18 @@ public enum HttpServerError: Error
 
 ## Enumeration Cases
 
+### `socketClosed`
+
+``` swift
+case socketClosed
+```
+
+### `socketFailed`
+
+``` swift
+case socketFailed(string: String)
+```
+
 ### `alreadyRunning`
 
 ``` swift

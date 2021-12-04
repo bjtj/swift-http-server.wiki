@@ -1,6 +1,6 @@
 # HttpServer
 
-Http Server
+Http Server Implementation
 
 ``` swift
 public class HttpServer 

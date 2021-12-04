@@ -12,7 +12,7 @@
   - [HttpResponse](./HttpResponse):
     HttpResponse
   - [HttpServer](./HttpServer):
-    Http Server
+    Http Server Implementation
   - [HttpServerRouter](./HttpServerRouter):
     Router
   - [InetAddress](./InetAddress):

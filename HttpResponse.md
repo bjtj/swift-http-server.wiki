@@ -11,7 +11,7 @@ public class HttpResponse
 ### `init(specVersion:statusCode:)`
 
 ``` swift
-public init(specVersion: HttpSpecVersion = .HTTP1_1, statusCode: HttpStatusCode) 
+public init(specVersion: HttpSpecVersion = .http1_1, statusCode: HttpStatusCode) 
 ```
 
 ## Properties
