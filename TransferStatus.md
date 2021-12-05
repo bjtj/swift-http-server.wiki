@@ -6,13 +6,13 @@ public enum TransferStatus
 
 ## Enumeration Cases
 
-### `completed`
+### `idle`
 
 ``` swift
 case idle, process, completed
 ```
 
-### `idle`
+### `completed`
 
 ``` swift
 case idle, process, completed
