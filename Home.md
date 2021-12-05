@@ -10,7 +10,8 @@
     Http Header
   - [HttpPacketReaderContext](./HttpPacketReaderContext)
   - [HttpPacketReader](./HttpPacketReader)
-  - [HttpRequest](./HttpRequest)
+  - [HttpRequest](./HttpRequest):
+    Http Request
   - [HttpResponse](./HttpResponse):
     HttpResponse
   - [HttpServer](./HttpServer):

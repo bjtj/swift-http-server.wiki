@@ -53,3 +53,9 @@ case custom(string: String)
 ``` swift
 case illegalArgument(string: String)
 ```
+
+### `unknownProtocolVersion`
+
+``` swift
+case unknownProtocolVersion(string: String)
+```
