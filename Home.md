@@ -4,6 +4,8 @@
     ChunkedTransfer
   - [FirstLine](./FirstLine):
     FirstLine
+  - [FixedTransfer](./FixedTransfer):
+    FixedTransfer
   - [HttpHeader](./HttpHeader):
     Http Header
   - [HttpPacketReaderContext](./HttpPacketReaderContext)
@@ -21,9 +23,6 @@
     KeyValuePair
   - [Network](./Network):
     Network
-  - [Transfer](./Transfer):
-    Transfer
-  - [ChunkedTransferFormatError](./ChunkedTransferFormatError)
   - [HttpConnectionType](./HttpConnectionType):
     HttpConnectionType
   - [HttpPacketReaderType](./HttpPacketReaderType)
@@ -40,11 +39,16 @@
     InetAddressError
   - [InetVersion](./InetVersion):
     InetVersion
+  - [TransferEncoding](./TransferEncoding):
+    TransferEncoding
+  - [TransferStatus](./TransferStatus)
 
 # Protocols
 
   - [HttpRequestHandler](./HttpRequestHandler):
     HttpRequestHandler
+  - [Transfer](./Transfer):
+    Transfer protocol
 
 # Global Typealiases
 

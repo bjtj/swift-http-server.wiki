@@ -1,23 +1,27 @@
 # Transfer
 
-Transfer
+Transfer protocol
 
 ``` swift
-public class Transfer 
+public protocol Transfer 
 ```
 
-## Initializers
+## Requirements
 
-### `init(remoteSocket:)`
+### status
 
 ``` swift
-public init(remoteSocket: Socket?) 
+var status: TransferStatus 
 ```
 
-## Properties
-
-### `remoteSocket`
+### remainingData
 
 ``` swift
-public var remoteSocket: Socket?
+var remainingData: Data? 
+```
+
+### read()
+
+``` swift
+func read() throws -> Data?
 ```

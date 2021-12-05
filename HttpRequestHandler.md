@@ -8,6 +8,12 @@ public protocol HttpRequestHandler
 
 ## Requirements
 
+### dumpBody
+
+``` swift
+var dumpBody: Bool 
+```
+
 ### onHeaderCompleted(header:​request:​response:​)
 
 ``` swift

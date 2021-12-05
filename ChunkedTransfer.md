@@ -3,29 +3,35 @@
 ChunkedTransfer
 
 ``` swift
-public class ChunkedTransfer 
+public class ChunkedTransfer: Transfer 
 ```
 
-## Initializers
+## Inheritance
 
-### `init(inputStream:bufferSize:)`
-
-``` swift
-public init(inputStream: InputStream, bufferSize: Int = 1024) 
-```
+[`Transfer`](./Transfer)
 
 ## Properties
 
-### `hasBytesAvailable`
+### `status`
+
+status
 
 ``` swift
-public var hasBytesAvailable: Bool 
+public var status: TransferStatus = .idle
+```
+
+### `remainingData`
+
+remaining buffer
+
+``` swift
+public var remainingData: Data? 
 ```
 
 ## Methods
 
-### `read(_:maxLength:)`
+### `read()`
 
 ``` swift
-public func read(_ buffer: UnsafeMutablePointer<UInt8>, maxLength: Int) -> Int 
+public func read() throws -> Data? 
 ```

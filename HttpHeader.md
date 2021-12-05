@@ -41,7 +41,7 @@ public var connectionType: HttpConnectionType?
 ### `transferEncoding`
 
 ``` swift
-public var transferEncoding: HttpTransferEncoding? 
+public var transferEncoding: TransferEncoding? 
 ```
 
 ### `expect`
@@ -73,5 +73,5 @@ public func contains(key: String?) -> Bool
 ### `read(text:)`
 
 ``` swift
-public static func read(text: String) -> HttpHeader 
+public static func read(text: String) throws -> HttpHeader 
 ```

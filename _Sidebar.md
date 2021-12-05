@@ -2,8 +2,8 @@
 <summary>Types</summary>
 
   - [ChunkedTransfer](./ChunkedTransfer)
-  - [ChunkedTransferFormatError](./ChunkedTransferFormatError)
   - [FirstLine](./FirstLine)
+  - [FixedTransfer](./FixedTransfer)
   - [HttpConnectionType](./HttpConnectionType)
   - [HttpHeader](./HttpHeader)
   - [HttpPacketReader](./HttpPacketReader)
@@ -23,7 +23,8 @@
   - [InetVersion](./InetVersion)
   - [KeyValuePair](./KeyValuePair)
   - [Network](./Network)
-  - [Transfer](./Transfer)
+  - [TransferEncoding](./TransferEncoding)
+  - [TransferStatus](./TransferStatus)
 
 </details>
 
@@ -31,6 +32,7 @@
 <summary>Protocols</summary>
 
   - [HttpRequestHandler](./HttpRequestHandler)
+  - [Transfer](./Transfer)
 
 </details>
 

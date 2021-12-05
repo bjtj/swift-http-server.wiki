@@ -37,5 +37,5 @@ public var description: String
 ### `read(text:)`
 
 ``` swift
-public static func read(text: String) -> FirstLine 
+public static func read(text: String) throws -> FirstLine 
 ```
