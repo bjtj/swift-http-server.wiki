@@ -24,11 +24,15 @@ public init?(addr: UnsafeMutablePointer<sockaddr>?) throws
 
 ### `version`
 
+Inet version
+
 ``` swift
 public var version: InetVersion
 ```
 
 ### `hostname`
+
+Hostname
 
 ``` swift
 public var hostname: String
@@ -36,11 +40,15 @@ public var hostname: String
 
 ### `port`
 
+Port number
+
 ``` swift
 public var port: Int32
 ```
 
 ### `description`
+
+To String
 
 ``` swift
 public var description: String 

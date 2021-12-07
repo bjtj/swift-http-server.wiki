@@ -14,7 +14,7 @@ public class ChunkedTransfer: Transfer
 
 ### `status`
 
-status
+Status
 
 ``` swift
 public var status: TransferStatus = .idle
@@ -22,7 +22,7 @@ public var status: TransferStatus = .idle
 
 ### `remainingData`
 
-remaining buffer
+Remaining Buffer
 
 ``` swift
 public var remainingData: Data? 
@@ -31,6 +31,8 @@ public var remainingData: Data?
 ## Methods
 
 ### `read()`
+
+Process Read
 
 ``` swift
 public func read() throws -> Data? 

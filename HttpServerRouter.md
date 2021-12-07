@@ -10,15 +10,19 @@ public class HttpServerRouter
 
 ### `register(pattern:handler:)`
 
-register router
+Register route
 
 ``` swift
 public func register(pattern: String, handler: HttpRequestHandler?) throws 
 ```
 
+  - Parameter pattern exact matching pattern or \*\* wildcard pattern
+
+  - Parameter handler handler for http request
+
 ### `unregister(pattern:)`
 
-unregister router
+Unregister route
 
 ``` swift
 public func unregister(pattern: String) 
@@ -26,7 +30,7 @@ public func unregister(pattern: String)
 
 ### `dispatch(path:)`
 
-dispatch router
+Dispatch handler with path
 
 ``` swift
 public func dispatch(path: String) -> HttpRequestHandler? 

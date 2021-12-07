@@ -24,7 +24,8 @@
     KeyValuePair
   - [HttpConnectionType](./HttpConnectionType):
     HttpConnectionType
-  - [HttpServer.Status](./HttpServer_Status)
+  - [HttpServer.Status](./HttpServer_Status):
+    Server Status
   - [HttpServerError](./HttpServerError):
     HttpServerError
   - [HttpSpecVersion](./HttpSpecVersion):
@@ -37,9 +38,9 @@
     InetAddressError
   - [InetVersion](./InetVersion):
     InetVersion
+  - [TransferStatus](./TransferStatus)
   - [TransferEncoding](./TransferEncoding):
     TransferEncoding
-  - [TransferStatus](./TransferStatus)
 
 # Protocols
 

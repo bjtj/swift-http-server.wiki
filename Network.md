@@ -10,11 +10,17 @@ public class Network
 
 ### `getInetAddress(targetVersion:)`
 
+Get representable inet address (avoid both ipv4 and ipv5 localhost)
+
 ``` swift
 public static func getInetAddress(targetVersion: InetVersion = .ipv4) -> InetAddress? 
 ```
 
+  - Parameter targetVersion target inet version (default: .ipv4)
+
 ### `getInetAddresses()`
+
+Get Inet Address List
 
 ``` swift
 public static func getInetAddresses() -> [InetAddress] 

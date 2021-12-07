@@ -10,6 +10,8 @@ public class HttpServer
 
 ### `monitorHandlerType`
 
+Http Server Status Monitoring Handler Type
+
 ``` swift
 public typealias monitorHandlerType = ((String?, HttpServer.Status, Error?) -> Void)
 ```
@@ -26,11 +28,15 @@ public init(hostname: String? = nil, port: Int = 0, backlog: Int = 5, reusePort:
 
 ### `running`
 
+Is Running?
+
 ``` swift
 public var running: Bool 
 ```
 
 ### `connectedSocketCount`
+
+Connected Socket Count
 
 ``` swift
 public var connectedSocketCount: Int 
@@ -46,7 +52,7 @@ public var serverAddress: InetAddress?
 
 ### `listeningPort`
 
-Get Listening Port
+Get Actual Listening Port
 
 ``` swift
 public var listeningPort: Int32? 
@@ -64,7 +70,7 @@ public func route(pattern: String, handler: HttpRequestHandler?) throws
 
 ### `monitor(monitorName:monitorHandler:)`
 
-set monitor
+Set Monitoring Handler
 
 ``` swift
 public func monitor(monitorName: String?, monitorHandler: monitorHandlerType?) -> Void 
@@ -72,13 +78,15 @@ public func monitor(monitorName: String?, monitorHandler: monitorHandlerType?) -
 
 ### `run(readyHandler:)`
 
-run
+Run Http Server
 
 ``` swift
 public func run(readyHandler: ((HttpServer, Error?) -> Void)? = nil) throws 
 ```
 
 ### `finish()`
+
+Finish Http Server
 
 ``` swift
 public func finish() 

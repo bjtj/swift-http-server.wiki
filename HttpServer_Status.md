@@ -1,5 +1,7 @@
 # HttpServer.Status
 
+Server Status
+
 ``` swift
 public enum Status 
 ```

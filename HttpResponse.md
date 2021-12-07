@@ -18,17 +18,16 @@ public init(specVersion: HttpSpecVersion = .http1_1, statusCode: HttpStatusCode)
 
 ### `header`
 
+Http Header
+
 ``` swift
 public var header 
 ```
 
-### `_data`
-
-``` swift
-public var _data: Data?
-```
-
 ### `data`
+
+Content Data and set content length with data size
+TODO:​ support other transfer types
 
 ``` swift
 public var data: Data? 
@@ -36,11 +35,15 @@ public var data: Data?
 
 ### `code`
 
+Get/Set code part of firstline
+
 ``` swift
 public var code: Int 
 ```
 
 ### `reason`
+
+Get/Set reason part of firstline
 
 ``` swift
 public var reason: String? 
@@ -48,11 +51,15 @@ public var reason: String?
 
 ### `contentType`
 
+Get/Set content type of http header
+
 ``` swift
 public var contentType: String? 
 ```
 
 ### `status`
+
+Get/Set Http Status (code & reason)
 
 ``` swift
 public var status: HttpStatusCode? 
@@ -61,6 +68,9 @@ public var status: HttpStatusCode?
 ## Methods
 
 ### `setStatus(code:reason:)`
+
+Set Status (code & reason)
+@deprecated use `status` computed variable
 
 ``` swift
 @available(*, deprecated, renamed: "status")
