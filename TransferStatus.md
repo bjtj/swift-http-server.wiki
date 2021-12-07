@@ -1,18 +1,20 @@
 # TransferStatus
 
+Transfer Status
+
 ``` swift
 public enum TransferStatus 
 ```
 
 ## Enumeration Cases
 
-### `idle`
+### `completed`
 
 ``` swift
 case idle, process, completed
 ```
 
-### `completed`
+### `idle`
 
 ``` swift
 case idle, process, completed

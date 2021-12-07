@@ -38,7 +38,8 @@
     InetAddressError
   - [InetVersion](./InetVersion):
     InetVersion
-  - [TransferStatus](./TransferStatus)
+  - [TransferStatus](./TransferStatus):
+    Transfer Status
   - [TransferEncoding](./TransferEncoding):
     TransferEncoding
 
