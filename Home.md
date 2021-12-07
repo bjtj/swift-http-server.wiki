@@ -8,8 +8,6 @@
     FixedTransfer
   - [HttpHeader](./HttpHeader):
     Http Header
-  - [HttpPacketReaderContext](./HttpPacketReaderContext)
-  - [HttpPacketReader](./HttpPacketReader)
   - [HttpRequest](./HttpRequest):
     Http Request
   - [HttpResponse](./HttpResponse):
@@ -26,7 +24,6 @@
     KeyValuePair
   - [HttpConnectionType](./HttpConnectionType):
     HttpConnectionType
-  - [HttpPacketReaderType](./HttpPacketReaderType)
   - [HttpServer.Status](./HttpServer_Status)
   - [HttpServerError](./HttpServerError):
     HttpServerError
@@ -50,7 +47,3 @@
     HttpRequestHandler
   - [Transfer](./Transfer):
     Transfer protocol
-
-# Global Typealiases
-
-  - [HttpPacketReaderDelegate](./HttpPacketReaderDelegate)

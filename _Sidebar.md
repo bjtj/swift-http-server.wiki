@@ -6,9 +6,6 @@
   - [FixedTransfer](./FixedTransfer)
   - [HttpConnectionType](./HttpConnectionType)
   - [HttpHeader](./HttpHeader)
-  - [HttpPacketReader](./HttpPacketReader)
-  - [HttpPacketReaderContext](./HttpPacketReaderContext)
-  - [HttpPacketReaderType](./HttpPacketReaderType)
   - [HttpRequest](./HttpRequest)
   - [HttpResponse](./HttpResponse)
   - [HttpServer](./HttpServer)
@@ -33,12 +30,5 @@
 
   - [HttpRequestHandler](./HttpRequestHandler)
   - [Transfer](./Transfer)
-
-</details>
-
-<details>
-<summary>Global Typealiases</summary>
-
-  - [HttpPacketReaderDelegate](./HttpPacketReaderDelegate)
 
 </details>
