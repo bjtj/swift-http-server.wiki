@@ -3,7 +3,7 @@
   - [ChunkedTransfer](./ChunkedTransfer):
     ChunkedTransfer
   - [FirstLine](./FirstLine):
-    FirstLine
+    HttpHeader FirstLine
   - [FixedTransfer](./FixedTransfer):
     FixedTransfer
   - [HttpHeader](./HttpHeader):
@@ -20,10 +20,10 @@
     Router
   - [InetAddress](./InetAddress):
     InetAddress
-  - [KeyValuePair](./KeyValuePair):
-    KeyValuePair
   - [Network](./Network):
     Network
+  - [KeyValuePair](./KeyValuePair):
+    KeyValuePair
   - [HttpConnectionType](./HttpConnectionType):
     HttpConnectionType
   - [HttpPacketReaderType](./HttpPacketReaderType)
