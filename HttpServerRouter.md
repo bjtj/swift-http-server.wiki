@@ -16,9 +16,10 @@ Register route
 public func register(pattern: String, handler: HttpRequestHandler?) throws 
 ```
 
-  - Parameters pattern: exact matching pattern or \*\* wildcard pattern
+#### Parameters
 
-  - Parameters handler: handler for http request
+  - pattern: exact matching pattern or \*\* wildcard pattern
+  - handler: handler for http request
 
 ### `unregister(pattern:)`
 
