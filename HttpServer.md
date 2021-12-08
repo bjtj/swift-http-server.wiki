@@ -8,6 +8,14 @@ public class HttpServer
 
 ## Nested Type Aliases
 
+### `connectionFilter`
+
+Connection Filter
+
+``` swift
+public typealias connectionFilter = ((Socket) -> Bool)
+```
+
 ### `monitorHandlerType`
 
 Http Server Status Monitoring Handler Type
@@ -32,6 +40,12 @@ Is Running?
 
 ``` swift
 public var running: Bool 
+```
+
+### `connectionFilter`
+
+``` swift
+public var connectionFilter: connectionFilter?
 ```
 
 ### `connectedSocketCount`
