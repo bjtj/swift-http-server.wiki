@@ -9,6 +9,7 @@
   - [HttpRequest](./HttpRequest)
   - [HttpResponse](./HttpResponse)
   - [HttpServer](./HttpServer)
+  - [HttpServer.Features](./HttpServer.Features)
   - [HttpServer.Status](./HttpServer.Status)
   - [HttpServerError](./HttpServerError)
   - [HttpServerRouter](./HttpServerRouter)

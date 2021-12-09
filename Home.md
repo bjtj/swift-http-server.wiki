@@ -42,6 +42,8 @@
     Transfer Status
   - [TransferEncoding](./TransferEncoding):
     TransferEncoding
+  - [HttpServer.Features](./HttpServer_Features):
+    Http Server Features
 
 # Protocols
 

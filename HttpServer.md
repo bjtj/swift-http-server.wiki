@@ -34,6 +34,14 @@ public init(hostname: String? = nil, port: Int = 0, backlog: Int = 5, reusePort:
 
 ## Properties
 
+### `features`
+
+features
+
+``` swift
+public var features: Features
+```
+
 ### `running`
 
 Is Running?
