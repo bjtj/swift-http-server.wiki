@@ -8,10 +8,10 @@ public class HttpResponse
 
 ## Initializers
 
-### `init(specVersion:statusCode:)`
+### `init(specVersion:status:)`
 
 ``` swift
-public init(specVersion: HttpSpecVersion = .http1_1, statusCode: HttpStatusCode) 
+public init(specVersion: HttpSpecVersion = .http1_1, status: HttpStatusCode) 
 ```
 
 ## Properties

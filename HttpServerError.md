@@ -59,3 +59,9 @@ case illegalArgument(string: String)
 ``` swift
 case unknownProtocolVersion(string: String)
 ```
+
+### `httpResponse`
+
+``` swift
+case httpResponse(status: HttpStatusCode, fields: [String:String]?, data: Data?)
+```

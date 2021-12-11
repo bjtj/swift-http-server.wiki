@@ -3,8 +3,12 @@
 Http Status Code
 
 ``` swift
-public enum HttpStatusCode 
+public enum HttpStatusCode: Error 
 ```
+
+## Inheritance
+
+`Error`
 
 ## Enumeration Cases
 
